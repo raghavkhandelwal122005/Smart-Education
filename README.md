@@ -8,8 +8,8 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/tanishqnarula12/smart-edu/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/tanishqnarula12/smart-edu?style=flat&color=8b9cff&label=stars"></a>
-  <a href="https://github.com/tanishqnarula12/smart-edu/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/tanishqnarula12/smart-edu?style=flat&color=76dfcb"></a>
+ <a href="https://github.com/raghavkhandelwal122005/Smart-Education/stargazers"><img alt="GitHub stars" src="https://img.shields.io/github/stars/raghavkhandelwal122005/Smart-Education?style=flat&color=8b9cff&label=stars"></a>
+<a href="https://github.com/raghavkhandelwal122005/Smart-Education/commits/main"><img alt="Last commit" src="https://img.shields.io/github/last-commit/raghavkhandelwal122005/Smart-Education?style=flat&color=76dfcb"></a>
   <img alt="React 18" src="https://img.shields.io/badge/React-18-149eca?style=flat&logo=react&logoColor=white">
   <img alt="Express 4" src="https://img.shields.io/badge/Express-4-333333?style=flat&logo=express&logoColor=white">
   <img alt="PostgreSQL 13+" src="https://img.shields.io/badge/PostgreSQL-13%2B-4169e1?style=flat&logo=postgresql&logoColor=white">
@@ -723,3 +723,20 @@ assistant answers from your real database records. Set `AI_PROVIDER` and
 ## Licence
 
 Built as a demonstration of a production-shaped academic management platform.
+
+---
+
+## 👨‍💻 My Individual Contributions
+
+**Raghav Khandelwal — Backend & AI Developer**
+
+- Backend development and RESTful API implementation.
+- Relational database design and integration.
+- AI chatbot integration and context-aware responses.
+- Retrieval-Augmented Generation (RAG) and document retrieval.
+- JWT authentication and Role-Based Access Control (RBAC).
+
+Developed collaboratively as a team project.
+
+[LinkedIn](https://www.linkedin.com/in/raghav-khandelwal-5b334a276/)
+
